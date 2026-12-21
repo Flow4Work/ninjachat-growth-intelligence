@@ -1,0 +1,523 @@
+{
+  "checkedAt": "2026-12-21",
+  "contentPages": [
+    [
+      "Home — Every AI. One app.",
+      "홈 — 모든 AI, 하나의 앱",
+      "https://www.ninjachat.ai/"
+    ],
+    [
+      "Pricing — Choose your plan",
+      "요금제 — 플랜 선택",
+      "https://www.ninjachat.ai/pricing"
+    ],
+    [
+      "Models — All 90 models, one subscription",
+      "모델 — 90개 모델 전체 목록",
+      "https://www.ninjachat.ai/models"
+    ],
+    [
+      "AI API — text, image, video & tools API",
+      "AI API — 텍스트·이미지·비디오 API",
+      "https://www.ninjachat.ai/ai-api"
+    ],
+    [
+      "Enterprise — NinjaChat for companies",
+      "엔터프라이즈 — 기업용 플랜",
+      "https://www.ninjachat.ai/enterprise"
+    ],
+    [
+      "AI Studio — create images & videos",
+      "AI 스튜디오 — 이미지·비디오 생성",
+      "https://www.ninjachat.ai/studio"
+    ],
+    [
+      "Free AI Tools — 24+ online tools",
+      "무료 AI 도구 — 24종 온라인 도구",
+      "https://www.ninjachat.ai/tools"
+    ],
+    [
+      "iOS App — NinjaChat AI for iPhone",
+      "iOS 앱 — 아이폰용 NinjaChat AI",
+      "https://www.ninjachat.ai/ios-app"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Poe",
+      "price": "—",
+      "free": [
+        "Quora's multi-model chat subscription: thousands of user-built bots on GPT, Claude, Gemini and others, sold as a points plan; a bot marketplace, where NinjaChat is a plain model+studio bundle.",
+        "콰라의 멀티모델 채팅 구독. GPT·클로드·제미나이 기반 봇 마켓플레이스와 포인트제를 파는데, NinjaChat은 봇 생태계 없이 모델+스튜디오만 묶은 번들."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://poe.com/",
+      "note": [
+        "Quora's multi-model chat subscription: thousands of user-built bots on GPT, Claude, Gemini and others, sold as a points plan; a bot marketplace, where NinjaChat is a plain model+studio bundle.",
+        "콰라의 멀티모델 채팅 구독. GPT·클로드·제미나이 기반 봇 마켓플레이스와 포인트제를 파는데, NinjaChat은 봇 생태계 없이 모델+스튜디오만 묶은 번들."
+      ]
+    },
+    {
+      "name": "Abacus AI (ChatLLM)",
+      "price": "ChatLLM Basic $10/user/mo, Pro $20/user/mo",
+      "free": [
+        "ChatLLM bundles frontier models with agents, coding and an enterprise AI platform for teams; NinjaChat is consumer-first with a thinner agent/enterprise layer.",
+        "ChatLLM은 여러 프론티어 모델에 에이전트·코딩·기업용 AI 플랫폼을 얹은 팀 중심 제품. NinjaChat은 개인 소비자 중심으로 에이전트·기업 기능이 얕음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://abacus.ai/pricing",
+      "note": [
+        "ChatLLM bundles frontier models with agents, coding and an enterprise AI platform for teams; NinjaChat is consumer-first with a thinner agent/enterprise layer.",
+        "ChatLLM은 여러 프론티어 모델에 에이전트·코딩·기업용 AI 플랫폼을 얹은 팀 중심 제품. NinjaChat은 개인 소비자 중심으로 에이전트·기업 기능이 얕음."
+      ]
+    },
+    {
+      "name": "Monica",
+      "price": "—",
+      "free": [
+        "All-in-one AI assistant/copilot (browser extension, desktop and mobile: chat, writing, image, translation); NinjaChat is a web/iOS chat app without a browser-extension copilot.",
+        "브라우저 확장·데스크톱·모바일을 아우르는 올인원 AI 코파일럿(채팅·글쓰기·이미지·번역). NinjaChat은 확장형 코파일럿 없이 웹/iOS 채팅 앱 중심."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://monica.im/",
+      "note": [
+        "All-in-one AI assistant/copilot (browser extension, desktop and mobile: chat, writing, image, translation); NinjaChat is a web/iOS chat app without a browser-extension copilot.",
+        "브라우저 확장·데스크톱·모바일을 아우르는 올인원 AI 코파일럿(채팅·글쓰기·이미지·번역). NinjaChat은 확장형 코파일럿 없이 웹/iOS 채팅 앱 중심."
+      ]
+    },
+    {
+      "name": "Mammouth AI",
+      "price": "Starter $12/month excl. VAT (monthly), 'Cancel anytime'",
+      "free": [
+        "French multi-model chat subscription (Claude, GPT, Gemini, Mistral...) with one flat plan; almost identical concept to NinjaChat but France-centric.",
+        "프랑스의 멀티모델 채팅 구독(클로드·GPT·제미나이·미스트랄 등)으로 단일 정액제. NinjaChat과 사실상 같은 컨셉이지만 프랑스 중심."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://mammouth.ai/pricing",
+      "note": [
+        "French multi-model chat subscription (Claude, GPT, Gemini, Mistral...) with one flat plan; almost identical concept to NinjaChat but France-centric.",
+        "프랑스의 멀티모델 채팅 구독(클로드·GPT·제미나이·미스트랄 등)으로 단일 정액제. NinjaChat과 사실상 같은 컨셉이지만 프랑스 중심."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "opinion on \"ninja chat \"",
+        "opinion on \"ninja chat \""
+      ],
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1tamjjg/opinion_on_ninja_chat/",
+      "note": [
+        "Post asking whether NinjaChat is worth it for exam prep with Claude Opus 4.6; thread now shows Reddit removed the post by its filters.",
+        "클로드 오퍼스 4.6으로 시험 대비를 하기에 닌자챗이 괜찮은지 묻는 글이다. 현재는 레딧 필터로 게시물이 제거된 상태다."
+      ]
+    },
+    {
+      "title": [
+        "Honest opinion on \"Ninja Chat \"",
+        "Honest opinion on \"Ninja Chat \""
+      ],
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1tamivu/honest_opinion_on_ninja_chat/",
+      "note": [
+        "Same user cross-posted the NinjaChat exam-prep question in r/ArtificialInteligence; also removed by Reddit filters.",
+        "같은 사용자가 닌자챗 시험 대비 질문을 r/ArtificialInteligence에 교차 게시했으며 이 글도 레딧 필터로 제거됐다."
+      ]
+    },
+    {
+      "title": [
+        "Spent a Week with This AI, and It's Honestly Blowing My Mind",
+        "Spent a Week with This AI, and It's Honestly Blowing My Mind"
+      ],
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1f9wvr1/spent_a_week_with_this_ai_and_its_honestly/",
+      "note": [
+        "Promotional-toned post praising NinjaChat as a \"game-changer\" after a week of use; author account is deleted.",
+        "일주일 써보니 닌자챗이 판을 바꿀 정도라고 칭찬하는 홍보성 글이다. 작성자 계정은 삭제된 상태다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "X (Twitter) @ninjachatai",
+      "url": "https://x.com/ninjachatai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Instagram @ninjachatai",
+      "url": "https://www.instagram.com/ninjachatai/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube — Ninjachat AI",
+      "url": "https://www.youtube.com/channel/UCD-_HCpirhqoqqBM-47fe_A",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Discord — Ninjachat AI",
+      "url": "https://discord.gg/YgG53ZKEGb",
+      "kind": [
+        "Official community",
+        "공식 커뮤니티"
+      ]
+    },
+    {
+      "name": "LinkedIn — Ninjachat AI",
+      "url": "https://www.linkedin.com/company/ninjachat-ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "App Store — NinjaChat AI",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586",
+      "kind": [
+        "App store listing",
+        "앱스토어 등록"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "UGC hook test: '50+ models in one app' vs 'stop paying for 5 AI subscriptions'"
+      ],
+      "body": [
+        "The posting bets on UGC campaigns at scale, but there is no proven creator hook yet: growth today is SEO, content and App Store. The opening 3 seconds decide whether a post earns views and installs.",
+        "공고는 대규모 UGC 캠페인에 베팅하지만 아직 검증된 크리에이터 훅이 없습니다. 지금 성장은 SEO·콘텐츠·앱스토어 중심입니다. 첫 3초가 조회수와 설치를 가릅니다."
+      ],
+      "hypothesis": [
+        "A cost-savings hook ('stop paying for 5 AI subscriptions') will earn a higher install rate per 1,000 views than a catalogue hook ('50+ models in one app').",
+        "비용 절감 훅('AI 구독 5개 결제 그만')이 카탈로그 훅('한 앱에서 50+ 모델')보다 1,000회 조회당 설치율이 높을 것이다."
+      ],
+      "test": [
+        "A/B: 60 creators split into two hook cohorts of 30, 2 posts each on TikTok/Reels/Shorts over 21 days, installs tracked by creator-specific links.",
+        "A/B: 크리에이터 60명을 훅별 30명씩 두 그룹으로 나눠 21일간 TikTok·Reels·Shorts에 각 2개 게시, 크리에이터별 링크로 설치 추적."
+      ],
+      "kpi": [
+        "Installs per 1,000 views by hook cohort",
+        "훅 그룹별 1,000회 조회당 설치 수"
+      ],
+      "guardrail": [
+        "Cost per install and creator payout per acquired install",
+        "설치당 비용과 확보 설치당 크리에이터 지급액"
+      ],
+      "evidence": {
+        "audit": [
+          "no-ugc-engine"
+        ],
+        "keywords": [
+          "UGC campaigns",
+          "installs"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Creator payout model: flat fee vs base plus install bonus"
+      ],
+      "body": [
+        "The role owns the creator engine from outreach to payout, and the payout model decides how many posts each dollar buys and whether creators return.",
+        "이 역할은 아웃리치부터 지급까지 크리에이터 엔진을 맡습니다. 정산 방식이 1달러로 몇 개의 게시물을 사는지, 크리에이터가 재참여하는지를 결정합니다."
+      ],
+      "hypothesis": [
+        "A base fee plus a bonus tied to verified installs yields a lower cost per verified install and a higher second-post rate than flat-fee deals.",
+        "설치 보너스가 붙은 기본료가 고정비 거래보다 검증 설치당 비용이 낮고 재게시율이 높을 것이다."
+      ],
+      "test": [
+        "A/B: 40 creators split 20/20 over 30 days; flat fee per post vs 50% base + install bonus; compare cost per verified install and second-post rate.",
+        "A/B: 크리에이터 40명을 20/20으로 나눠 30일간 게시당 고정비 대 기본료 50%+설치 보너스를 비교, 검증 설치당 비용과 재게시율 측정."
+      ],
+      "kpi": [
+        "Cost per verified install by payout model",
+        "정산 모델별 검증 설치당 비용"
+      ],
+      "guardrail": [
+        "Creator second-post rate and payout disputes",
+        "크리에이터 재게시율과 정산 분쟁 수"
+      ],
+      "evidence": {
+        "audit": [
+          "creator-payout-manual"
+        ],
+        "keywords": [
+          "outreach to payout",
+          "creator and influencer engine"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Programmatic page template: per-model page vs per-use-case page"
+      ],
+      "body": [
+        "The posting makes programmatic pages the core of SEO. The template decides whether 'X model in one app' pages rank and convert, and there is no evidence yet which layout does.",
+        "공고는 프로그래매틱 페이지를 SEO의 핵심으로 봅니다. 어떤 템플릿이 '한 앱에서 쓰는 X 모델' 페이지를 순위에 올리고 전환시키는지 아직 근거가 없습니다."
+      ],
+      "hypothesis": [
+        "Use-case led pages ('best AI for image generation in one app') convert visitors to signup better than per-model pages ('how to use model X').",
+        "사용사례 중심 페이지('이미지 생성 최적 AI 한 앱')가 모델별 페이지('모델 X 사용법')보다 가입 전환이 높을 것이다."
+      ],
+      "test": [
+        "Ship 20 pages of each template (40 total) from the keyword map and compare after 30 days: indexed ratio, organic clicks and signup rate per 1,000 page views.",
+        "키워드 지도에서 템플릿별 20개씩 총 40개를 출시하고 30일 후 색인율·자연 클릭·1,000뷰당 가입률 비교."
+      ],
+      "kpi": [
+        "Organic clicks and signup rate per 1,000 page views by template",
+        "템플릿별 자연 검색 클릭과 1,000 페이지뷰당 가입률"
+      ],
+      "guardrail": [
+        "Indexed page ratio and thin-content flags",
+        "색인된 페이지 비율과 저품질 콘텐츠 플래그"
+      ],
+      "evidence": {
+        "audit": [
+          "seo-thin-pages"
+        ],
+        "keywords": [
+          "programmatic pages",
+          "SEO"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "AI-search citation test: structured FAQ blocks on programmatic pages"
+      ],
+      "body": [
+        "The posting asks for an SEO machine that owns every AI search query that matters. Today answer engines cite competitor listicles when asked for the best multi-model AI app.",
+        "공고는 중요한 모든 AI 검색 쿼리를 장악하는 SEO 머신을 요구합니다. 지금은 최고의 멀티모델 AI 앱을 물으면 경쟁사 리스티클이 인용됩니다."
+      ],
+      "hypothesis": [
+        "Adding a structured FAQ and quotable comparison block to programmatic pages raises the share of sampled AI answers that cite NinjaChat within 28 days.",
+        "프로그래매틱 페이지에 구조화 FAQ와 인용 가능한 비교 블록을 넣으면 28일 내 표본 AI 답변의 NinjaChat 인용 비율이 오를 것이다."
+      ],
+      "test": [
+        "A/B by page: add the FAQ block to half of 40 target pages, sample the same 20 prompts weekly in ChatGPT and Claude for 28 days, count citations.",
+        "페이지 단위 A/B: 대상 40개 중 절반에 FAQ 블록 추가, 같은 20개 질문을 ChatGPT·Claude에 매주 28일간 질의해 인용 횟수 집계."
+      ],
+      "kpi": [
+        "Share of sampled AI answers citing NinjaChat",
+        "NinjaChat을 인용한 AI 답변 표본 비율"
+      ],
+      "guardrail": [
+        "Organic click-through from those pages",
+        "해당 페이지의 자연 검색 클릭률"
+      ],
+      "evidence": {
+        "audit": [
+          "ai-answer-visibility"
+        ],
+        "keywords": [
+          "AI search query",
+          "SEO"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "App Store first screenshot: model wall vs default chat screen"
+      ],
+      "body": [
+        "The posting names the App Store as one of three growth pillars today. The first screenshot decides install conversion on the store listing.",
+        "공고는 앱스토어를 현재 세 가지 성장 기둥 중 하나로 꼽습니다. 스토어 리스팅의 첫 스크린샷이 설치 전환을 좌우합니다."
+      ],
+      "hypothesis": [
+        "A first screenshot showing the model lineup side by side lifts App Store impression-to-install rate versus the current default chat screenshot.",
+        "모델 라인업을 나란히 보여주는 첫 스크린샷이 현재 기본 채팅 스크린샷보다 앱스토어 노출 대비 설치율을 올릴 것이다."
+      ],
+      "test": [
+        "App Store product page A/B for 28 days: current first screenshot vs model-wall screenshot, with at least 2,500 impressions per variant before calling.",
+        "앱스토어 제품 페이지 A/B 28일: 현재 첫 스크린샷 대 모델 월 스크린샷, 변형당 최소 2,500 노출 후 판정."
+      ],
+      "kpi": [
+        "App Store impression-to-install rate",
+        "앱스토어 노출 대비 설치율"
+      ],
+      "guardrail": [
+        "Store rating and refund rate",
+        "스토어 평점과 환불율"
+      ],
+      "evidence": {
+        "audit": [
+          "appstore-listing"
+        ],
+        "keywords": [
+          "App Store",
+          "installs"
+        ],
+        "competitors": true,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Referral loop: bonus usage for inviter and invitee"
+      ],
+      "body": [
+        "The posting asks to ship growth features with product and engineering. A referral loop is the cheapest organic channel once creators bring the first installs.",
+        "공고는 제품·엔지니어링과 그로스 기능 출시를 요구합니다. 크리에이터가 첫 설치를 가져온 뒤 추천 루프는 가장 저렴한 자연 채널입니다."
+      ],
+      "hypothesis": [
+        "An invite-a-friend loop that grants bonus usage to both sides lifts invite rate and paying subscribers versus the current upgrade screen alone.",
+        "양쪽에 추가 사용량을 주는 친구 초대 루프가 현재 업그레이드 화면 단독보다 초대율과 유료 구독자를 늘릴 것이다."
+      ],
+      "test": [
+        "A/B in product: 50/50 new signups for 14 days per arm, current upgrade screen vs referral card shown after the first successful chat; track invite sent, invite accepted and subscription started.",
+        "제품 내 A/B: 신규 가입자 50/50, 업그레이드 화면 대 첫 대화 성공 후 추천 카드 노출, 14일간 초대 발송·수락·구독 시작 추적."
+      ],
+      "kpi": [
+        "Invite-to-signup conversion and referrals per 100 active users",
+        "초대 대비 가입 전환율과 활성 사용자 100명당 추천 수"
+      ],
+      "guardrail": [
+        "Trial abuse rate, refund rate and churn",
+        "체험 어뷰징률, 환불율, 이탈률"
+      ],
+      "evidence": {
+        "audit": [
+          "no-referral-loop"
+        ],
+        "keywords": [
+          "growth features",
+          "consumer",
+          "self-serve"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "ninjachat|ninja chat|ninja ai"
+    },
+    {
+      "id": "multimodel",
+      "name": [
+        "Multi-model & all-in-one",
+        "멀티모델·올인원"
+      ],
+      "color": "#3175e8",
+      "match": "all.?in.?one|multiple ai models|multi.?model|one subscription|every model|멀티모델|올인원|한 앱|통합"
+    },
+    {
+      "id": "permodel",
+      "name": [
+        "Per-model queries",
+        "모델별 검색"
+      ],
+      "color": "#7b72ca",
+      "match": "gpt|claude|gemini|grok|midjourney|sora|flux|llama|deepseek|kimi|kling|runway"
+    },
+    {
+      "id": "usecase",
+      "name": [
+        "Use-case intent",
+        "사용 사례 의도"
+      ],
+      "color": "#d0944e",
+      "match": "image|video|writing|coding|essay|resume|chatbot|ai app|이미지|영상|글쓰기"
+    },
+    {
+      "id": "compare",
+      "name": [
+        "Comparisons & alternatives",
+        "비교·대안"
+      ],
+      "color": "#ca6720",
+      "match": "vs|alternative|best|compare|top|review|비교|대안|추천"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other queries",
+        "기타 검색"
+      ],
+      "color": "#b7c0cd",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "multimodel",
+    "permodel",
+    "usecase",
+    "compare",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

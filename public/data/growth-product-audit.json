@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-21",
+  "source": "https://www.ninjachat.ai",
+  "sourceRead": "2026-12-21T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 790000,
+  "perkOpens": 260,
+  "registeredUsers": 790000,
+  "livePerks": 90,
+  "monthlyVisitors": 92380,
+  "monthlyOpens": 0,
+  "catalogueCount": 12,
+  "top": [
+    [
+      "ninjachat",
+      960
+    ],
+    [
+      "seedance",
+      736360
+    ],
+    [
+      "ninja chat",
+      660
+    ],
+    [
+      "ninjachat.ai)",
+      160
+    ],
+    [
+      "nija chat",
+      140
+    ]
+  ],
+  "issues": [
+    {
+      "id": "model-count-inconsistent",
+      "severity": "medium",
+      "url": "https://www.ninjachat.ai/models",
+      "title": "Model count differs across official pages: 50+ on the homepage, 90 on /models, 20+ on the iOS page",
+      "titleKo": "공식 페이지마다 모델 수가 다름: 홈 50+, /models 90, iOS 페이지 20+",
+      "reproduce": "Open https://www.ninjachat.ai/ (hero badge reads 'GPT Claude Gemini Grok Kimi DeepSeek 50+'; meta description says '50+ models'); open /models (hero says 'All 90 models. One subscription.', 67 chat / 12 image / 11 video); check /ios-app meta description ('GPT-5, Claude, Gemini & 20+ AI models').",
+      "reproduceKo": "홈(히어로 배지 '50+', 메타 설명 '50+ models') → /models('All 90 models', 채팅 67·이미지 12·비디오 11) → /ios-app 메타 설명('20+ AI models')을 차례로 열어 확인.",
+      "observed": "Three different model counts (50+, 90, 20+, plus '260+ models' on the API page for a different catalog) on the same day. The homepage never states 90 even though /models does.",
+      "observedKo": "같은 날 확인한 공식 수치가 50+, 90, 20+(API 페이지 별도 카탈로그 260+)으로 제각각. /models는 90개라는데 홈에는 90이 어디에도 없음.",
+      "impact": "A visitor comparing bundles cannot tell how many models the plan includes, and search/AI answer engines get conflicting snippets from the same domain - directly against the 'own every AI search query' growth mandate.",
+      "impactKo": "번들 비교 중인 방문자가 포함 모델 수를 믿을 수 없고, 검색·AI 답변 엔진이 같은 도메인에서 상충하는 스니펫을 받음. 'AI 검색 쿼리를 선점한다'는 그로스 목표와 정면 충돌.",
+      "recommendation": "Drive the number from one source (90 models: 67 chat / 12 image / 11 video) and use it in the homepage hero, all meta descriptions, the iOS page and JSON-LD.",
+      "recommendationKo": "숫자를 한 소스(90개: 채팅 67·이미지 12·비디오 11)로 일원화해 홈 히어로·모든 메타 설명·iOS 페이지·JSON-LD에 동일하게 노출.",
+      "screenshot": null
+    },
+    {
+      "id": "credits-not-explained",
+      "severity": "high",
+      "url": "https://www.ninjachat.ai/pricing",
+      "title": "Chat 'credits' have no per-model exchange rate and 'separate premium limits' are undisclosed",
+      "titleKo": "채팅 크레딧의 모델별 환산 기준이 없고 '프리미엄 모델 별도 한도'도 비공개",
+      "reproduce": "Open /pricing, read the plan cards (1,500 / 5,000 / 10,000 chat credits per month), then expand FAQ 'How do credits work?'.",
+      "reproduceKo": "/pricing 플랜 카드(채팅 크레딧 월 1,500/5,000/10,000)를 본 뒤 FAQ 'How do credits work?' 펼치기.",
+      "observed": "FAQ answer: 'The credits used per request vary by model. Premium chat models also have separate usage limits.' No table shows how many credits each model costs or what the premium limits are; the page's JSON-LD calls the same allowance '1,500 chat messages' while the UI says 'chat credits'.",
+      "observedKo": "FAQ 답변은 '요청당 소모 크레딧은 모델마다 다르고, 프리미엄 채팅 모델은 별도 사용 한도가 있다'고만 함. 모델별 크레딧 소모표도, 프리미엄 한도 수치도 없음. 같은 페이지 JSON-LD는 이를 'chat messages'라고 불러 UI의 'chat credits'와 용어도 불일치.",
+      "impact": "A buyer cannot work out how many GPT-6.2 Sol or Claude Opus messages $9-$36 buys, so the homepage 'save $80/mo' calculator cannot be checked - a predictable driver of sign-up drop-off and 'credits ran out' complaints.",
+      "impactKo": "$9~$36로 GPT-6.2 Sol·클로드 오퍼스 메시지를 몇 번 쓸 수 있는지 계산할 수 없어, 홈의 '월 $80 절약' 계산기를 검증할 수 없음. 가입 이탈과 '크레딧 소진' 불만의 전형적 원인.",
+      "recommendation": "Publish a per-model credit cost table (chat/image/video) and the premium-model caps on /pricing, and use one term ('credits') in both UI and JSON-LD.",
+      "recommendationKo": "/pricing에 모델별 크레딧 소모표(채팅·이미지·비디오)와 프리미엄 모델 한도 수치를 공개하고, UI·JSON-LD 용어를 'credits'로 통일.",
+      "screenshot": null
+    },
+    {
+      "id": "annual-preselected-nonrefundable",
+      "severity": "medium",
+      "url": "https://www.ninjachat.ai/pricing",
+      "title": "Annual billing is preselected, headline $9/mo hides the $101 upfront charge, and the no-refund rule sits in a collapsed FAQ",
+      "titleKo": "연간 결제가 기본 선택이고 $9/월 헤드라인이 $101 선결제를 가리며, 환불 불가 조항은 접힌 FAQ에 숨어 있음",
+      "reproduce": "Load /pricing: the Annual tab ('Save up to 32%') is active by default, cards show '$9/ month · Billed $101 annually' while the page title/meta say 'From $11/mo'. Expand 'What changes with annual billing?' and 'Can I change or cancel my plan?'.",
+      "reproduceKo": "/pricing 로드 시 'Annual Save up to 32%' 탭이 기본 선택, 카드에는 '$9/ month · Billed $101 annually'가 표시되지만 페이지 제목·메타는 'From $11/mo'. 'What changes with annual billing?'과 'Can I change or cancel my plan?' 펼치기.",
+      "observed": "FAQ: 'You pay for the year up front... It renews yearly until you cancel, and the current year is not refunded.' Cancellation is 'Any time, from Settings. If you subscribed through the App Store, manage it there.' Plan cards only say 'Cancel renewal anytime.' with no price shown on the Checkout-side plan buttons.",
+      "observedKo": "FAQ: '1년치를 선결제하며 취소 전까지 매년 갱신되고, 현재 연도는 환불되지 않는다.' 취소는 'Settings에서 언제든, App Store 구독은 App Store에서'. 플랜 카드에는 'Cancel renewal anytime.'만 있고 환불 불가·선결제 금액 안내는 접힌 FAQ에만 있음.",
+      "impact": "First-time visitors anchoring on $9/mo meet a $101-$294 upfront charge at checkout and learn about the no-refund rule only after expanding an FAQ - a setup for chargebacks and 1-star reviews (Trustpilot currently 1.9 / 17 reviews).",
+      "impactKo": "$9/월에 앵커링한 신규 방문자가 결제 시 $101~$294 선결제를 만나고, 환불 불가 규정은 FAQ를 펼쳐야만 알 수 있음. 결제 취소·1점 리뷰의 전형적 패턴(현재 트러스트파일럿 1.9/17건).",
+      "recommendation": "Show monthly and annual prices side by side with the yearly total on every plan card, and put 'annual plans are non-refundable after purchase' next to the Annual toggle.",
+      "recommendationKo": "모든 플랜 카드에 월간/연간 가격과 연간 총액을 나란히 표기하고, '연간 플랜 구매 후 환불 불가'를 연간 토글 옆에 명시.",
+      "screenshot": null
+    },
+    {
+      "id": "no-free-tier",
+      "severity": "high",
+      "url": "https://www.ninjachat.ai/pricing",
+      "title": "No free plan or trial is offered on the pricing page; the only free entry is a few one-shot tools",
+      "titleKo": "가격 페이지에 무료 플랜·체험이 없고, 무료 진입점은 일회성 도구 몇 개뿐",
+      "reproduce": "Open /pricing - only Starter, Pro and Expert are listed (no Free column). Open /tools: 'A few let you try once without an account.' The header CTA 'Get started' links to /login.",
+      "reproduceKo": "/pricing 열기 - Starter·Pro·Expert만 있고 Free 열이 없음. /tools에는 '일부 도구는 계정 없이 한 번 시도 가능'이라고만 표기. 헤더 CTA 'Get started'는 /login으로 이동.",
+      "observed": "Cheapest paid plan is $11/mo monthly ($9/mo annual). Nothing on the public pricing page lets a visitor send a few free messages per day (contrast: Venice AI advertises a Free $0 plan with 10 text / 15 image prompts per day).",
+      "observedKo": "최저 유료 플랜은 월 $11(연간 시 월 $9). 공개 가격 페이지 어디에도 매일 몇 통의 무료 메시지를 보낼 수 있는 무료 티어 안내가 없음(비교: Venice AI는 무료 $0 플랜에 하루 텍스트 10회·이미지 15회를 명시).",
+      "impact": "With a 1.9/5 Trustpilot score and a $11 minimum, a cold visitor has no low-risk way to test quality before paying - a large drop-off point in a self-serve funnel that needs to grow to 100M users.",
+      "impactKo": "트러스트파일럿 1.9점과 최저 $11이라는 조건에서 신규 방문자가 품질을 확인할 저위험 수단이 없음. 1억 사용자를 노리는 셀프서브 퍼널의 큰 이탈 지점.",
+      "recommendation": "Add a visible Free tier (e.g. limited daily messages on a base model) or a no-card trial, and link it from the why-us / hero 'Try it' CTA and the pricing table.",
+      "recommendationKo": "기본 모델 일일 무료 메시지 등 눈에 보이는 Free 플랜이나 카드 없는 체험을 추가하고, 히어로 'Try it' CTA와 가격표에서 바로 연결.",
+      "screenshot": null
+    },
+    {
+      "id": "support-email-only",
+      "severity": "medium",
+      "url": "https://www.ninjachat.ai/support",
+      "title": "Support page is a single email address with 24-48h response; no help center or refund/cancellation policy page",
+      "titleKo": "지원 페이지는 이메일 주소 하나와 24~48시간 응답뿐, 헬프센터·환불/취소 정책 페이지 없음",
+      "reproduce": "Open /support: the whole page is 'Contact us at: team@ninjachat.ai. We typically respond within 24-48 hours.' No link to a help center, docs, or a refund/cancellation policy.",
+      "reproduceKo": "/support 열기: 페이지 전체가 'team@ninjachat.ai로 문의, 보통 24~48시간 내 응답' 뿐. 헬프센터·문서·환불/취소 정책 링크 없음.",
+      "observed": "No self-serve knowledge base, no billing FAQ page, no visible refund policy (the only refund wording found is inside the /pricing FAQ: 'the current year is not refunded'). Apple App Store and web subscriptions are told to manage cancellations in two different places.",
+      "observedKo": "셀프서브 도움말 센터, 결제 FAQ 페이지, 환불 정책이 없음(/pricing FAQ의 '현재 연도 환불 불가'가 유일한 환불 문구). 취소 경로도 'Settings'와 'App Store' 두 곳으로 갈림.",
+      "impact": "For a consumer subscription with an existing 1.9/5 Trustpilot rating, making billing issues wait on email for 24-48h pushes unhappy users to public reviews instead of resolving in-app.",
+      "impactKo": "이미 트러스트파일럿 1.9점인 소비자 구독에서 결제 문제를 24~48시간 이메일 대기로 돌리면, 사용자가 앱 내 해결 대신 공개 리뷰로 이동하게 됨.",
+      "recommendation": "Publish a searchable help center with billing/refund/cancellation articles, surface it in the footer and in-app settings, and keep one cancellation path for web and App Store subscribers.",
+      "recommendationKo": "결제·환불·취소 문서가 있는 검색 가능한 헬프센터를 만들어 푸터·앱 설정에 노출하고, 웹·App Store 구독자의 취소 경로를 일관되게 안내.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "users",
+      "labelKo": "사용자",
+      "display": "790K+",
+      "value": 790000,
+      "sourceUrl": "https://www.ninjachat.ai/models",
+      "quote": "790K+ users"
+    },
+    {
+      "label": "API models",
+      "labelKo": "API 모델 수",
+      "display": "260+ Models",
+      "value": 260,
+      "sourceUrl": "https://www.ninjachat.ai/api-models",
+      "quote": "AI API Pricing & Models — Compare 260+ Models"
+    },
+    {
+      "label": "models",
+      "labelKo": "모델 수",
+      "display": "90 models",
+      "value": 90,
+      "sourceUrl": "https://www.ninjachat.ai/models",
+      "quote": "All 90 models. One subscription."
+    },
+    {
+      "label": "starting price",
+      "labelKo": "시작 가격",
+      "display": "From $11/mo",
+      "value": 11,
+      "sourceUrl": "https://www.ninjachat.ai/pricing",
+      "quote": "NinjaChat Pricing — Every model. One plan. From $11/mo"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "users",
+    "registeredUsersKo": "사용자",
+    "perkOpensEn": "API models",
+    "perkOpensKo": "API 모델 수",
+    "livePerksEn": "models",
+    "livePerksKo": "모델 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

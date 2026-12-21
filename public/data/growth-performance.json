@@ -1,0 +1,111 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/ninjachat-ai",
+  "crosscheck": "https://www.similarweb.com/website/ninjachat.ai/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 238340,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 92380,
+      "mom": -61.24
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      51.8
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      40.4
+    ],
+    [
+      "Referrals",
+      "추천 유입",
+      5.4
+    ],
+    [
+      "Social",
+      "소셜",
+      1.6
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0.7
+    ],
+    [
+      "Email",
+      "이메일",
+      0.1
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      9.1
+    ],
+    [
+      "Brazil",
+      "브라질",
+      7.3
+    ],
+    [
+      "Vietnam",
+      "베트남",
+      3.9
+    ],
+    [
+      "Germany",
+      "독일",
+      3.8
+    ],
+    [
+      "Italy",
+      "이탈리아",
+      3.4
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 15,
+    "pagesPerVisit": 1.87,
+    "bounceRate": 38.33
+  },
+  "funnelSource": "https://www.ninjachat.ai/careers/head-of-growth",
+  "terms": "https://www.ninjachat.ai/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/ninjachat.ai/overview/"
+  },
+  "targets": {
+    "visits": 230000,
+    "bounceRate": 35,
+    "referralAI": 8
+  },
+  "baselineVisits": 92380
+}

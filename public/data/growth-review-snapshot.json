@@ -1,0 +1,447 @@
+{
+  "checkedAt": "2026-12-21",
+  "ratings": [
+    {
+      "companyId": "ninjachat",
+      "company": "NinjaChat",
+      "platform": "Trustpilot",
+      "rating": 1.9,
+      "reviewCount": 17,
+      "url": "https://www.trustpilot.com/review/ninjachat.ai",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": "88",
+        "2": "6",
+        "3": "0",
+        "4": "0",
+        "5": "6"
+      }
+    },
+    {
+      "companyId": "ninjachat",
+      "company": "NinjaChat",
+      "platform": "App Store (iOS)",
+      "rating": 4.13,
+      "reviewCount": 216,
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "ninjachat",
+      "company": "NinjaChat",
+      "platform": "Capterra",
+      "rating": 5,
+      "reviewCount": 2,
+      "url": "https://www.capterra.com/p/10023272/Ninjachat-AI/",
+      "collectedAt": "2026-12-21"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6a74565145cfc87258bf86c7",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a74565145cfc87258bf86c7",
+      "rating": 1,
+      "titleI18n": [
+        "DON'T WASTE MONEY ON NINJACHAT- HORRIBLE SERVICE, IF YOU CAN EVEN CALL IT A \"SERVICE\"",
+        "닌자챗에 돈 낭비하지 마세요 - 끔찍한 서비스, 서비스라 부를 수 있다면"
+      ],
+      "summary": [
+        "Says NinjaChat pushes users to buy credits and fails at every prompt even after a week on the $99/month plan, and recommends running a local model instead.",
+        "크레딧 구매를 강요하고 월 $99 요금제를 일주일 써도 모든 프롬프트에서 실패한다며, 로컬 모델을 직접 돌리는 편이 낫다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-6a5a50b9776a1b95d3788421",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a5a50b9776a1b95d3788421",
+      "rating": 1,
+      "titleI18n": [
+        "Avoid at all costs",
+        "어떤 일이 있어도 피하세요"
+      ],
+      "summary": [
+        "Says the company kept charging three months after cancellation and customer service never responded.",
+        "구독을 해지한 지 3개월이 지났는데도 계속 결제됐고 고객지원은 응답이 없었다고 주장한다."
+      ]
+    },
+    {
+      "id": "tp-6a56fb1491e252788a97e404",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a56fb1491e252788a97e404",
+      "rating": 1,
+      "titleI18n": [
+        "Complete scam",
+        "완전 사기"
+      ],
+      "summary": [
+        "Calls it a complete scam: there is no way to reach a real person, and after cancelling he was charged again with no refund.",
+        "사람과 연결이 불가능하고, 해지했는데도 다시 결제된 뒤 환불도 받지 못했다고 주장한다."
+      ]
+    },
+    {
+      "id": "tp-6a3f3e8ecff6436fd7ed5e8a",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a3f3e8ecff6436fd7ed5e8a",
+      "rating": 1,
+      "titleI18n": [
+        "Extremly terrible site dont put your…",
+        "끔찍한 사이트, 카드 정보를 넣지 마세요"
+      ],
+      "summary": [
+        "Warns readers not to enter their card, saying users get charged for no reason and cannot cancel the subscription.",
+        "카드 정보를 넣지 말라고 경고하며, 이유 없이 결제되고 구독을 해지할 수도 없다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-6a3e0724469f72fcf7d0a7e4",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a3e0724469f72fcf7d0a7e4",
+      "rating": 1,
+      "titleI18n": [
+        "clickbait",
+        "낚시"
+      ],
+      "summary": [
+        "Calls the offer clickbait because the message limit is used up after a single text.",
+        "한 문장만 보내도 한도가 소진되는 낚시성 서비스라고 비판한다."
+      ]
+    },
+    {
+      "id": "tp-6a207ffb7f59913852af6b01",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a207ffb7f59913852af6b01",
+      "rating": 1,
+      "titleI18n": [
+        "Scam site",
+        "사기 사이트"
+      ],
+      "summary": [
+        "Says the advertised free chat hits its limit after one message and immediately pushes users to a paid plan.",
+        "무료 채팅을 광고하지만 한 메시지만 입력해도 한도에 도달한다며 유료 결제로 유도한다고 주장한다."
+      ]
+    },
+    {
+      "id": "tp-6a01c1f0700d812c7a914238",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a01c1f0700d812c7a914238",
+      "rating": 1,
+      "titleI18n": [
+        "It’s a f SCAM and builded by ignorant…",
+        "사기이며 초보가 만든 졸작"
+      ],
+      "summary": [
+        "Says he subscribed but could not use the chat, got no reply from support after two weeks, and his subscription disappeared within days.",
+        "구독했지만 채팅을 쓸 수 없었고 2주가 지나도 지원 응답이 없었으며 며칠 만에 구독이 사라졌다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-69b6ca87cdfc1e43860321e4",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/69b6ca87cdfc1e43860321e4",
+      "rating": 1,
+      "titleI18n": [
+        "Its basicaly a scam",
+        "사실상 사기"
+      ],
+      "summary": [
+        "Reports video generation not working while still consuming credits, image output well below the advertised model, buggy chat and no reply to refund requests.",
+        "영상 생성은 작동하지 않으면서 크레딧만 소모되고, 광고한 모델 수준에 못 미치는 이미지, 버그 많은 채팅, 환불 요청 무응답을 호소한다."
+      ]
+    },
+    {
+      "id": "tp-698b219bb06aa3ec378f115a",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/698b219bb06aa3ec378f115a",
+      "rating": 1,
+      "titleI18n": [
+        "Support responds to chats very slowly.",
+        "지원 응답이 매우 느림"
+      ],
+      "summary": [
+        "Wanted monthly billing but was charged for a full year by mistake and got no response from support.",
+        "월간 결제를 원했는데 실수로 연간 결제가 되어 전액이 빠져나갔고 지원 응답도 없었다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-69818c9dbf37eb1e616995d0",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/69818c9dbf37eb1e616995d0",
+      "rating": 2,
+      "titleI18n": [
+        "NinjaChat - good for 'play-time', not so good for 'work-time'",
+        "놀이용으로는 좋지만 업무용으로는 아쉬움"
+      ],
+      "summary": [
+        "Sees it as a decent all-you-can-eat playpen for image generation, but login codes never arrive, the bundled models are heavily scaled back and credits often need manual updates.",
+        "이미지 생성용 놀이터로는 괜찮지만 로그인 코드가 오지 않고, 제공 모델이 크게 제한돼 있으며 크레딧을 수동으로 갱신해야 하는 경우가 많다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-692835bb10bc8b1a80bac957",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/692835bb10bc8b1a80bac957",
+      "rating": 1,
+      "titleI18n": [
+        "Quotas do not reset each month",
+        "매달 쿼터가 초기화되지 않음"
+      ],
+      "summary": [
+        "Says monthly quotas stopped resetting in November 2025 despite a yearly subscription, emails and Discord went unanswered, and the only 5-star review looks like a YouTuber promoting the product.",
+        "연간 구독 중인데 2025년 11월부터 월 쿼터가 초기화되지 않고 이메일과 디스코드에도 응답이 없으며, 유일한 5점 후기는 유튜버의 홍보로 보인다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-68dac64e149e35684de98cce",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/68dac64e149e35684de98cce",
+      "rating": 1,
+      "titleI18n": [
+        "Disappointing",
+        "실망"
+      ],
+      "summary": [
+        "Says the platform kept returning errors on a test prompt and never produced usable output.",
+        "테스트 프롬프트에서 계속 오류만 나왔고 쓸 만한 결과물을 한 번도 받지 못했다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-68be80bd589b5d7912468b0b",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/68be80bd589b5d7912468b0b",
+      "rating": 5,
+      "titleI18n": [
+        "It's cheaper and gives more models",
+        "더 저렴하고 모델도 더 많음"
+      ],
+      "summary": [
+        "Positive: says the yearly plan bought in May has saved money and gives access to more models.",
+        "5월에 연간 구독을 시작해 돈을 아꼈고 더 많은 모델을 쓸 수 있다는 긍정 후기다."
+      ]
+    },
+    {
+      "id": "tp-68a1a295089387eb7ae0f43d",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/68a1a295089387eb7ae0f43d",
+      "rating": 1,
+      "titleI18n": [
+        "They dont value users money , they want to loot it.",
+        "사용자 돈을 아끼려 하지 않고 뜯어가려 한다"
+      ],
+      "summary": [
+        "Complains of no refunds, throttled messages, inconsistent quality, a buggy UI and no visible improvement.",
+        "환불 없음, 메시지 속도 제한, 들쭉날쭉한 품질, 버그 많은 UI, 개선 없는 서비스라고 비판한다."
+      ]
+    },
+    {
+      "id": "tp-687256583b37e21cf80af22f",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/687256583b37e21cf80af22f",
+      "rating": 1,
+      "titleI18n": [
+        "Broken image upload, poor maintenance, unresponsive support.",
+        "이미지 업로드 고장, 관리 부실, 지원 무응답"
+      ],
+      "summary": [
+        "A premium subscriber reports that the image upload feature stopped working and that support does not respond.",
+        "유료 구독자가 이미지 업로드 기능이 작동하지 않고 지원도 응답하지 않는다고 신고한다."
+      ]
+    },
+    {
+      "id": "tp-686607be171309d96dd4f8be",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/686607be171309d96dd4f8be",
+      "rating": 1,
+      "titleI18n": [
+        "DO NOT SIGN UP FOR THIS",
+        "이거 절대 가입하지 마세요"
+      ],
+      "summary": [
+        "Says he cancelled in January but is still being charged despite several emails to the company.",
+        "1월에 해지했는데도 여러 차례 이메일을 보냈음에도 계속 결제되고 있다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-679fdb4c37b7626549d178db",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/679fdb4c37b7626549d178db",
+      "rating": 1,
+      "titleI18n": [
+        "Complete scam",
+        "완전 사기"
+      ],
+      "summary": [
+        "Says the models served are not the ones advertised, that he received no answer, and that his bank refused to stop the transaction.",
+        "광고한 모델이 실제로 제공되지 않고 연락에도 답이 없었으며 은행이 거래 취소를 거절했다고 말한다."
+      ]
+    },
+    {
+      "id": "as-14774972873",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Credit scam",
+        "크레딧 사기"
+      ],
+      "summary": [
+        "One-word complaint calling NinjaChat a credit scam.",
+        "닌자챗을 크레딧 사기라고 한 단어로 비판한 1점 후기다."
+      ]
+    },
+    {
+      "id": "as-14770886357",
+      "topic": "other",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Utterly CENSORED",
+        "완전히 검열됨"
+      ],
+      "summary": [
+        "Says the app used to be uncensored but is now fully censored like Gemini or ChatGPT, and asks for the uncensored version back.",
+        "예전에는 검열이 없었는데 이제는 제미나이·챗GPT처럼 100% 검열된다며 검열 없는 버전을 되돌려 달라고 요청한다."
+      ]
+    },
+    {
+      "id": "as-14629239549",
+      "topic": "other",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Bad AI app.",
+        "형편없는 AI 앱"
+      ],
+      "summary": [
+        "Says the app advertises zero censorship yet censors everything.",
+        "검열 제로를 광고하면서 모든 것을 검열한다고 비판한다."
+      ]
+    },
+    {
+      "id": "as-14628483330",
+      "topic": "other",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Censures my own photos",
+        "내 사진까지 검열"
+      ],
+      "summary": [
+        "A content creator says the app blocks even safe-for-work photos he wanted to edit.",
+        "콘텐츠 제작자가 본인 사진을 편집하려는데 안전한 사진까지 차단한다고 말한다."
+      ]
+    },
+    {
+      "id": "as-14611441659",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Stole my Money",
+        "내 돈을 훔쳐갔다"
+      ],
+      "summary": [
+        "Says he could not decline a free trial and $14.48 was taken straight from his bank.",
+        "무료 체험을 거절할 수 없었고 은행 계좌에서 14.48달러가 바로 빠져나갔다고 말한다."
+      ]
+    },
+    {
+      "id": "as-14579184976",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Worst app ..",
+        "최악의 앱"
+      ],
+      "summary": [
+        "Calls the app slow with poor image and video output, and says a friend who made content for the company was never paid.",
+        "앱이 느리고 이미지·영상 결과물이 형편없다며, 회사 홍보 콘텐츠를 만든 지인이 돈을 받지 못했다고 주장한다."
+      ]
+    },
+    {
+      "id": "as-14557228959",
+      "topic": "other",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Built Its Reputation on “Freedom,” Then Quietly Abandoned It",
+        "자유를 내세워 평판을 쌓고는 조용히 버렸다"
+      ],
+      "summary": [
+        "Says NinjaChat sold users on freedom and no censorship, then a recent update added heavy censorship and refusals.",
+        "자유와 무검열을 내세워 사용자를 모은 뒤 최근 업데이트로 강한 검열과 거부를 넣었다고 비판한다."
+      ]
+    },
+    {
+      "id": "as-14532831294",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Muy buena app",
+        "아주 좋은 앱"
+      ],
+      "summary": [
+        "Spanish-language 5-star review: delivers what it promises.",
+        "스페인어 5점 후기로, 약속한 기능을 제대로 제공한다고 평가한다."
+      ]
+    },
+    {
+      "id": "as-14460744809",
+      "topic": "other",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 2,
+      "titleI18n": [
+        "False advertisement, poor optimization",
+        "허위 광고와 부실한 최적화"
+      ],
+      "summary": [
+        "Says pro/premium promises ultimate freedom but is heavily censored, regrets paying for a year, and hits messages that web browsing only works on desktop.",
+        "프로·프리미엄이 완전한 자유를 약속하지만 심하게 검열되고, 연간 결제를 후회하며, 웹 브라우징은 데스크톱에서만 된다는 안내가 나온다고 말한다."
+      ]
+    },
+    {
+      "id": "as-14094006369",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/ninjachat-ai/id6757115586?see-all=reviews",
+      "rating": 4,
+      "titleI18n": [
+        "Such an amazing app",
+        "정말 놀라운 앱"
+      ],
+      "summary": [
+        "Says a couple of months of use has helped the reviewer create things, and calls it inexpensive and worth every dollar.",
+        "두 달가량 사용하며 창작에 도움이 됐고, 저렴한 가격에 돈이 아깝지 않다고 평가한다."
+      ]
+    },
+    {
+      "id": "cap-10023272-1",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/10023272/Ninjachat-AI/",
+      "rating": 5,
+      "titleI18n": [
+        "Good for image generation",
+        "이미지 생성용으로 좋음"
+      ],
+      "summary": [
+        "Calls it the best image-generation solution he has found (Seedream 5, Seedance 2.5 Pro, Google Nano Banana) and says the credit allowance is fair for the yearly price, wishing for more Kling/Krea models.",
+        "시드림 5, 시댄스 2.5 프로, 구글 나노 바나나 등을 쓸 수 있어 찾은 것 중 최고의 이미지 생성 솔루션이며 연간 가격 대비 크레딧도 합리적이라고 평가하고, 클링·크레아 모델 추가를 바란다."
+      ]
+    },
+    {
+      "id": "cap-10023272-2",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/10023272/Ninjachat-AI/",
+      "rating": 5,
+      "titleI18n": [
+        "9/10 experience with ninjachat",
+        "닌자챗 9/10 경험"
+      ],
+      "summary": [
+        "Says it saves money and gets the job done, is useful for comparing answers from several AI models, with only some lag in the chat arena.",
+        "돈을 아끼고 여러 AI 모델 답변을 비교하기에 유용하며, 채팅 아레나가 조금 느린 것 말고는 좋다고 평가한다."
+      ]
+    }
+  ]
+}
