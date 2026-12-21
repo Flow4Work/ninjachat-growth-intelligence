@@ -2,7 +2,7 @@
 
 A data-backed growth workspace built for the **NinjaChat — Head of Growth** role.
 
-- Live demo: https://ninjachat-head-of-growth-intelligence.vercel.app
+- Live demo: https://ninjachat-growth-intelligence.vercel.app
 - Job posting: https://www.ninjachat.ai/careers/head-of-growth
 
 > Unofficial portfolio by Leo Park. Not affiliated with NinjaChat. Built from public data only; all figures are estimates collected on 2026-12-21.
